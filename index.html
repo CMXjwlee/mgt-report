@@ -214,6 +214,41 @@
   .eact .del{border:1px solid #f0c4c0;background:#fff;color:var(--bad);margin-right:auto}
   @media (max-width:960px){ .tiles{grid-template-columns:1fr 1fr} .mgrid{grid-template-columns:1fr} .brow{grid-template-columns:72px 1fr 120px;font-size:13px} .tile .v{font-size:22px} }
 
+
+  /* ── 총무 대시보드 v2 ── */
+  .layout.gafull{grid-template-columns:minmax(0,1fr)} .layout.gafull>#nav{display:none}
+  .gtabs{position:static;max-height:none;display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin:18px 0 22px;scrollbar-width:none}
+  .gtabs::-webkit-scrollbar{display:none}
+  nav.gtabs a{flex:none;padding:11px 14px;border-radius:0;font-size:15px;font-weight:600;color:var(--sub);border-bottom:3px solid transparent;margin-bottom:-1px}
+  nav.gtabs a:hover{background:none;color:var(--ink)} nav.gtabs a.on{color:var(--navy);border-color:var(--accent)}
+  .gtabs b{display:inline-block;min-width:20px;text-align:center;margin-left:6px;padding:0 6px;border-radius:99px;background:var(--badbg);color:var(--bad);font-size:12px;line-height:20px}
+  .kps{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .kp{display:flex;flex-direction:column;padding:20px 22px;text-decoration:none;color:inherit;border-left:1px solid var(--line);min-width:0} .kp:first-child{border-left:0} .kp:hover{background:#f8fafd}
+  .kp .k{font-size:14px;color:var(--sub);font-weight:600} .kp .v{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.3;margin-top:4px;font-variant-numeric:tabular-nums} .kp .v small{font-size:15px;font-weight:600;color:var(--sub);margin-left:3px} .kp .s{font-size:13px;color:var(--sub)}
+  .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px} .g2,.pn{margin-top:16px} .g2>.pn{margin-top:0}
+  .pn{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-width:0} .pn h3{margin:0 0 12px;font-size:17px;letter-spacing:-.01em} .pn h3 span{font-size:14px;font-weight:600;color:var(--sub);margin-left:4px}
+  .todo button{display:flex;width:100%;align-items:center;gap:10px;padding:12px 4px;border:0;border-top:1px solid #edf0f4;background:none;text-align:left;font-size:15px;cursor:pointer} .todo button:first-child{border-top:0} .todo button:hover{background:#f8fafd}
+  .todo i{width:8px;height:8px;border-radius:50%;flex:none;background:#9aa7b6} .todo i.r{background:var(--bad)} .todo i.y{background:#e08a00} .todo span{flex:1;min-width:0} .todo b{color:var(--accent);white-space:nowrap} .todo em{font-style:normal;color:var(--mute)}
+  .stb+.stb{margin-top:18px} .stb .cap{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin-bottom:6px} .stb .cap a{font-weight:700;color:var(--ink);text-decoration:none}
+  .sbar{display:flex;gap:2px;height:10px;border-radius:99px;overflow:hidden;background:#eef1f5} .sbar i{min-width:4px}
+  .sbar .over,.lg .over{background:#d64a41} .sbar .d30,.lg .d30{background:#e98f1b} .sbar .d90,.lg .d90{background:#f3c650} .sbar .ok,.lg .ok{background:var(--accent)} .sbar .none,.lg .none{background:#c3ccd8} .sbar .skip,.lg .skip{background:#dfe4ea} .lg .ct{background:#8fb4ee}
+  .lg{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:13px;color:var(--sub)} .lg i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px} .lg b{color:var(--ink)}
+  .sch .row{display:grid;grid-template-columns:84px 104px 84px minmax(0,1fr) 150px;gap:12px;align-items:center;padding:11px 4px;border-top:1px solid #edf0f4;cursor:pointer;font-size:15px} .sch .row:first-child{border-top:0} .sch .row:hover,.cer:hover{background:#f8fafd}
+  .dday{font-weight:800;font-variant-numeric:tabular-nums;color:var(--accent)} .dday.d30,.dday.over{color:var(--bad)} .dday.d90{color:var(--warn)}
+  .sch .dt{color:var(--sub);font-variant-numeric:tabular-nums} .sch .tg{justify-self:start;font-size:13px;font-weight:600;color:var(--sub);background:#eef1f5;border-radius:6px;padding:2px 8px} .sch .nm{font-weight:600;min-width:0} .sch .nm small{font-weight:400;font-size:13px;color:var(--sub);margin-left:8px} .sch .wh{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--sub);text-align:right}
+  .mch{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;height:180px} .mch>div{display:flex;flex-direction:column;align-items:center;min-width:0} .mch em{font-style:normal;font-size:13px;font-weight:700;height:20px} .mch .cb{flex:1;width:100%;max-width:26px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid var(--line)} .mch .cb i{display:block} .mch .ma{background:var(--accent)} .mch .mb{background:#8fb4ee} .mch small{font-size:12px;color:var(--sub);white-space:nowrap;margin-top:6px} .mch small b{color:var(--ink)}
+  .fxb>div{display:grid;grid-template-columns:90px 1fr auto;gap:12px;align-items:center;padding:7px 0;font-size:14px} .fxb .tr{height:10px;background:#eef1f5;border-radius:99px;overflow:hidden} .fxb .tr i{display:block;height:100%;background:var(--accent)} .fxb b{font-variant-numeric:tabular-nums}
+  .gsec .sechd{border-bottom:0;padding-bottom:0} .gsec .ctbar{margin:14px 0}
+  .cel{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .ceh,.cer{display:grid;grid-template-columns:96px minmax(200px,1.5fr) 200px 104px 116px minmax(160px,1.2fr) 48px;gap:14px;align-items:center;padding:12px 18px} .ceh{background:#f6f8fb;font-size:13px;font-weight:600;color:var(--sub);padding:10px 18px}
+  .cer{border-top:1px solid #edf0f4;cursor:pointer;font-size:14px} .cer small{display:block;font-size:13px;color:var(--sub)} .cer .c2 b{font-size:15px} .cer .c3{font-variant-numeric:tabular-nums} .cer .c4{text-align:right;font-variant-numeric:tabular-nums} .ceh span:nth-child(4){text-align:right} .cer .c6{color:var(--sub);line-height:1.5} .cer .c6 em{font-style:normal;font-weight:700;color:var(--warn);margin-right:4px} .cer a{color:var(--accent);font-weight:600;text-decoration:none}
+  .cer .pg{display:block;height:5px;background:#e9edf3;border-radius:99px;overflow:hidden;margin-top:6px} .cer .pg i{display:block;height:100%;background:var(--accent)} .cer .pg.over i{background:#d64a41} .cer .pg.d30 i{background:#e98f1b} .cer .pg.d90 i{background:#f3c650}
+  .stc{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px;background:#eef1f5;color:var(--sub);white-space:nowrap} .stc.over{background:var(--badbg);color:var(--bad)} .stc.d30{background:#fde3cd;color:#994500} .stc.d90{background:var(--warnbg);color:#7d4a00} .stc.ok{background:#e6efff;color:#1f5bc4}
+  .cer:focus-visible,.sch .row:focus-visible,.todo button:focus-visible,.gtabs a:focus-visible,.kp:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  @media (max-width:1180px){ .ceh{display:none} .cer{grid-template-columns:96px minmax(0,1fr) auto;gap:6px 14px} .cer .c3{grid-column:2} .cer .c4{grid-column:3;grid-row:1} .cer .c5{grid-column:3;grid-row:2} .cer .c6{grid-column:2} .cer .c7{grid-column:3;text-align:right} .cer .c1{grid-row:1/4;align-self:start} }
+  @media (max-width:960px){ .kps{grid-template-columns:1fr 1fr} .kp{border-left:0;border-top:1px solid var(--line);padding:16px 18px} .kp:nth-child(-n+2){border-top:0} .kp:nth-child(even){border-left:1px solid var(--line)} .kp:last-child:nth-child(odd){grid-column:1/-1} .kp .v{font-size:25px} .g2{grid-template-columns:1fr} }
+  @media (max-width:640px){ .pn{padding:18px 16px} .sch .row{grid-template-columns:66px minmax(0,1fr) 84px;gap:2px 10px} .sch .nm{grid-column:2;grid-row:1} .sch .nm small{display:block;margin:0} .sch .dt{grid-column:2;grid-row:2;font-size:13px} .sch .tg{grid-column:3;grid-row:1;justify-self:end} .sch .wh{grid-column:3;grid-row:2;font-size:13px} .mch{gap:3px} .mch small{font-size:12px} .mch small b{display:block;line-height:1} .mch>div:nth-child(even) small{visibility:hidden} .fxb>div{grid-template-columns:78px 1fr auto;gap:8px} .cer{padding:14px 14px;grid-template-columns:minmax(0,1fr) auto} .cer .c1{grid-column:1;grid-row:1;display:flex;gap:8px;align-items:center} .cer .c2,.cer .c3,.cer .c6{grid-column:1/-1} .cer .c4{grid-column:2;grid-row:1} .cer .c5{grid-column:1;grid-row:auto} .cer .c7{grid-column:2;align-self:center} }
+
   /* ── 보고서 보기 ── */
   main.reading{max-width:1180px;font-size:16px}
   .rcover{background:var(--navy);color:#fff;border-radius:16px;padding:32px 36px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
@@ -504,12 +539,12 @@
   });
 
   function enter(user,months){
-    ME=user; MODE='report'; $('month').classList.remove('hidden');
+    ME=user; MODE='report'; gaFull(false); $('month').classList.remove('hidden');
     $('newm').classList.toggle('hidden',!canEdit());
     $('who').textContent=user.name+' ('+user.sabun+')'+(canEdit()?' · 편집':'');
     fillMonths(months);
     show(true);
-    if(location.hash==='#ga'){ showGa(); if(months.length) load(months[0]); return; }
+    if(isGa()){ showGa(); if(months.length) load(months[0]); return; }
     if(months.length) load(months[0]); else $('main').innerHTML='<div class="loading">등록된 보고월이 없습니다.</div>';
   }
 
@@ -1600,7 +1635,7 @@ var PPTX = (function(){
   const unused=function(g){ return HAS(g['사용액']) ? N(g['현금지원액'])+N(g['바우처지원액'])+N(g['자부담'])-N(g['사용액']) : null; };
   const SEL=['선정','진행 중','완료'], APPLY=['신청 예정','신청 중','신청 완료'];
   const GA_CYC={'월':1,'분기':3,'반기':6,'연':12};
-  const GA_LABEL={fixed:'고정비',contract:'계약',grant:'지원사업·인증·행사'};
+  const GA_LABEL={fixed:'고정비',contract:'계약',grant:'지원사업·인증·행사',cert:'대외인증·단체가입 및 협약'};
   const won=function(n){ n=Math.round(Number(n)||0); return n.toLocaleString('ko-KR'); };
   const manwon=function(n){ n=Number(n)||0; if(Math.abs(n)>=1e8) return (n/1e8).toFixed(n%1e8?1:0)+'<small>억원</small>'; if(Math.abs(n)>=1e4) return won(n/1e4)+'<small>만원</small>'; return won(n)+'<small>원</small>'; };
   const days=function(a,b){ if(!a||!b) return null; return Math.round((Date.parse(b+'T00:00:00Z')-Date.parse(a+'T00:00:00Z'))/86400000); };
@@ -1615,8 +1650,9 @@ var PPTX = (function(){
 
   window.addEventListener('hashchange',function(){
     if(!TOKEN) return;
-    if(location.hash==='#ga' && MODE!=='ga'){ if(EDITING && !confirmLeave()){ history.replaceState(null,'','#'); return; } EDITING=null; showGa(); }
-    else if(location.hash!=='#ga' && MODE==='ga'){ MODE='report'; $('month').classList.remove('hidden'); $('newm').classList.toggle('hidden',!canEdit()); $('nav').innerHTML=''; if(CUR) render(); else if($('month').value) load($('month').value); }
+    if(isGa() && MODE==='ga'){ if(!GAKEEP){ CEF.st=''; CEF.q=''; } GAKEEP=false; if(GAD) renderGa(); window.scrollTo(0,0); }
+    else if(isGa()){ if(EDITING && !confirmLeave()){ history.replaceState(null,'','#'); return; } EDITING=null; showGa(); }
+    else if(MODE==='ga'){ MODE='report'; gaFull(false); $('month').classList.remove('hidden'); $('newm').classList.toggle('hidden',!canEdit()); $('nav').innerHTML=''; if(CUR) render(); else if($('month').value) load($('month').value); }
   });
 
   function showGa(){
@@ -1640,24 +1676,113 @@ var PPTX = (function(){
     return {fx:fx, fxSum:fx.reduce(function(a,f){return a+monthly(f)},0), ctr:ctr, tot:tot};
   }
 
-  function renderGa(){
-    const C=gaCalc(), D=GAD.data, t=GAD.today;
-    const urgent=C.ctr.filter(function(x){return x.key<=90}).length, chk=D.contract.filter(function(c){return c['진행']==='?'}).length;
-    const certSoon=D.grant.filter(function(g){ const d=days(t,g['종료일']); return g['구분']==='인증' && g['상태']!=='포기' && d!==null && d>=0 && d<=90; }).length;
-    const running=D.grant.filter(function(g){return g['구분']==='지원사업' && ['선정','진행 중'].indexOf(g['상태'])>=0}).length;
-    const applying=D.grant.filter(function(g){return (g['구분']==='지원사업'||g['구분']==='인증') && APPLY.indexOf(g['상태'])>=0}).length;
-    const upcoming=D.grant.filter(function(g){ const d=days(t,g['시작일']); return (g['구분']==='채용행사'||g['구분']==='간담회·점검') && d!==null && d>=0 && d<=30 && ['미선정','포기'].indexOf(g['상태'])<0; }).length;
-    let h='<div class="gahd"><div><div class="meta">㈜컨트로맥스 · 경영지원팀 · 기준일 '+esc(t)+'</div><h2>총무 대시보드</h2></div><div><a class="back" href="#">← 월간 보고로</a></div></div>'+
-      '<div class="tiles">'+
-      '<div class="tile"><div class="k">월 고정비</div><div class="v">'+manwon(C.fxSum)+'</div><div class="s">'+C.fx.length+'개 항목 · 연 환산 '+won(C.fxSum*12)+'원</div></div>'+
-      '<div class="tile'+(urgent?' alert':'')+'"><div class="k">90일 내 종료·통보 계약</div><div class="v">'+urgent+'<small>건</small></div><div class="s">진행 중 '+C.ctr.length+'건'+(chk?' · 확인 필요 '+chk+'건':'')+'</div></div>'+
-      '<div class="tile"><div class="k">지원사업</div><div class="v">'+running+'<small>건 진행</small></div><div class="s">신청·심사 단계(인증 포함) '+applying+'건'+(upcoming?' · 30일 내 행사 '+upcoming+'건':'')+(certSoon?' · 인증 만료 임박 '+certSoon+'건':'')+'</div></div>'+
-      '<div class="tile"><div class="k">미수령 / 미사용</div><div class="v" style="font-size:22px">'+manwon(C.tot.unpaid)+' <span style="color:var(--mute);font-weight:500">/</span> '+manwon(C.tot.unused)+'</div><div class="s">수령액·사용액 입력한 사업 기준'+(C.tot.unk?' · 미입력 '+C.tot.unk+'건':'')+'</div></div>'+
-      '</div>';
-    h+='<section class="big" id="ga1">'+gaFixed(C)+'</section><section class="big" id="ga2">'+gaContracts(C)+'</section><section class="big" id="ga3">'+gaGrants(C)+'</section>';
-    $('main').innerHTML=h;
-    $('nav').innerHTML='<a class="l1" href="#">← 월간 보고</a><a class="l1" href="#ga" data-go="ga1">고정비</a><a class="l1" href="#ga" data-go="ga2">계약</a><a class="l1" href="#ga" data-go="ga3">정부지원사업</a>';
+  /* ── 화면 구성: 탭 (#ga, #ga/cert, #ga/club, #ga/contract, #ga/fixed, #ga/grant) ── */
+  const GA_TABS=[['home','홈'],['cert','대외인증'],['club','단체가입 및 협약'],['contract','계약'],['fixed','고정비'],['grant','지원사업·행사']];
+  const CERT_G={cert:'대외인증',club:'단체가입 및 협약'};
+  const CERT_ST=[['over','지남'],['d30','30일 이내'],['d90','90일 이내'],['ok','유효'],['none','기한 없음'],['skip','갱신 안 함']];
+  const CEF={st:'',q:''};
+  const isGa=function(){ return /^#ga(\/|$)/.test(location.hash); };
+  const gaTab=function(){ const k=location.hash.split('/')[1]||'home'; return GA_TABS.some(function(t){return t[0]===k})?k:'home'; };
+  const gaFull=function(on){ document.querySelector('.layout').classList.toggle('gafull',on); };
+  const certAll=function(){ return GAD.data.cert||[]; };
+  const certSt=function(c){ if(c['처리']==='갱신 안 함') return 'skip'; const d=days(GAD.today,c['종료일']); return d===null?'none':d<0?'over':d<=30?'d30':d<=90?'d90':'ok'; };
+  const stChip=function(k){ const o=CERT_ST.find(function(x){return x[0]===k}); return '<span class="stc '+k+'">'+o[1]+'</span>'; };
+  const dText=function(d){ return d===null?'–':d>0?'D-'+d:d===0?'D-Day':(-d)+'일 지남'; };
+  const dCls=function(d){ return d===null?'none':d<0?'over':d<=30?'d30':d<=90?'d90':'ok'; };
+
+  /* 계약·인증·단체·지원사업 일정을 한 줄로 */
+  function gaSchedule(C){
+    const t=GAD.today, L=[];
+    certAll().forEach(function(c){ if(certSt(c)==='skip') return; const d=days(t,c['종료일']); if(d===null) return;
+      L.push({d:d,date:c['종료일'],tab:c['구분']===CERT_G.cert?'cert':'club',tag:c['구분']===CERT_G.cert?'인증':c['세부구분']||'단체',name:c['이름'],org:c['기관'],what:c['날짜기준']||'만료일',id:'cert|'+c['ID']}); });
+    C.ctr.forEach(function(x){ const c=x.c; if(x.dn!==null&&x.dn>=0) L.push({d:x.dn,date:c['통보일'],tab:'contract',tag:'계약',name:c['계약명'],org:c['상대방'],what:'통보 기한',id:'contract|'+c['ID']});
+      if(x.de!==null&&x.de>=0) L.push({d:x.de,date:isoEnd(c),tab:'contract',tag:'계약',name:c['계약명'],org:c['상대방'],what:'종료일',id:'contract|'+c['ID']}); });
+    GAD.data.grant.forEach(function(g){ if(['미선정','포기','완료'].indexOf(g['상태'])>=0) return; const d=days(t,g['다음일정일']); if(d===null||d<0) return;
+      L.push({d:d,date:g['다음일정일'],tab:'grant',tag:'지원사업',name:g['사업명'],org:g['주관기관'],what:g['다음일정']||'다음 일정',id:'grant|'+g['ID']}); });
+    return L.sort(function(a,b){return a.d-b.d});
   }
+  const segBar=function(parts){ const n=parts.reduce(function(a,p){return a+p[2]},0); return '<div class="sbar">'+(n?parts.filter(function(p){return p[2]}).map(function(p){return '<i class="'+p[0]+'" style="flex:'+p[2]+'" title="'+esc(p[1])+' '+p[2]+'건"></i>'}).join(''):'<i class="none" style="flex:1"></i>')+'</div>'; };
+  const certParts=function(list){ return CERT_ST.map(function(s){ return [s[0],s[1],list.filter(function(c){return certSt(c)===s[0]}).length]; }); };
+
+  function renderGa(){
+    const C=gaCalc(), tab=gaTab(), D=GAD.data;
+    const cert=certAll().filter(function(c){return c['구분']===CERT_G.cert}), club=certAll().filter(function(c){return c['구분']===CERT_G.club});
+    const late=function(l){ return l.filter(function(c){return certSt(c)==='over'}).length; };
+    const n={cert:late(cert),club:late(club),contract:C.ctr.filter(function(x){return x.key<=30}).length};
+    gaFull(true); $('nav').innerHTML='';
+    let h='<div class="gahd"><div><div class="meta">㈜컨트로맥스 · 경영지원팀 · 기준일 '+esc(GAD.today)+'</div><h2>총무 대시보드</h2></div><div><a class="back" href="#">← 월간 보고로</a></div></div>'+
+      '<nav class="gtabs" aria-label="총무 대시보드 메뉴">'+GA_TABS.map(function(t){ return '<a href="#ga'+(t[0]==='home'?'':'/'+t[0])+'"'+(t[0]===tab?' class="on" aria-current="page"':'')+'>'+t[1]+(n[t[0]]?'<b>'+n[t[0]]+'</b>':'')+'</a>'; }).join('')+'</nav>';
+    if(tab==='home') h+=gaHome(C,cert,club);
+    else if(tab==='cert'||tab==='club') h+='<section class="gsec">'+gaCerts(tab)+'</section>';
+    else if(tab==='contract') h+='<section class="gsec" id="ga2">'+gaContracts(C)+'</section>';
+    else if(tab==='fixed') h+='<section class="gsec" id="ga1">'+gaFixed(C)+'</section>';
+    else h+='<section class="gsec" id="ga3">'+gaGrants(C)+'</section>';
+    $('main').innerHTML=h;
+    const on=document.querySelector('.gtabs a.on'); if(on) on.parentNode.scrollLeft=Math.max(0,on.offsetLeft-40);
+  }
+
+  function gaHome(C,cert,club){
+    const D=GAD.data, S=gaSchedule(C), soon=S.filter(function(x){return x.d>=0&&x.d<=90});
+    const cnt=function(l,k){return l.filter(function(c){return certSt(c)===k}).length};
+    const valid=function(l){return l.filter(function(c){return ['ok','d90','d30','none'].indexOf(certSt(c))>=0}).length};
+    const running=D.grant.filter(function(g){return g['구분']==='지원사업'&&['선정','진행 중'].indexOf(g['상태'])>=0}).length;
+    const over=D.contract.filter(function(c){return c['만료경과']==='Y'}).length, chk=D.contract.filter(function(c){return c['진행']==='?'}).length;
+    const kpi=function(tab,k,v,u,s,bad){ return '<a class="kp" href="#ga/'+tab+'"><span class="k">'+k+'</span><span class="v'+(bad?' bad':'')+'">'+v+(u?'<small>'+u+'</small>':'')+'</span><span class="s">'+s+'</span></a>'; };
+    let h='<div class="kps">'+
+      kpi('cert','유효한 대외인증',valid(cert),'건','등록 '+cert.length+'건'+(cnt(cert,'over')?' · 지남 '+cnt(cert,'over')+'건':''))+
+      kpi('club','단체가입 및 협약',valid(club),'건','등록 '+club.length+'건'+(cnt(club,'over')?' · 지남 '+cnt(club,'over')+'건':''))+
+      kpi('contract','진행 중 계약',C.ctr.length,'건','90일 안에 종료·통보 '+C.ctr.filter(function(x){return x.key<=90}).length+'건')+
+      kpi('fixed','월 고정비',manwon(C.fxSum),'','연 환산 '+won(C.fxSum*12)+'원')+
+      kpi('grant','진행 중 지원사업',running,'건','미사용 '+won(C.tot.unused/1e4)+'만원')+'</div>';
+    const todo=[['cert|over','기한이 지난 대외인증',cnt(cert,'over'),'r'],['club|over','기한이 지난 단체가입 및 협약',cnt(club,'over'),'r'],
+      ['cert|d30','30일 안에 끝나는 대외인증',cnt(cert,'d30'),'y'],['club|d30','30일 안에 끝나는 단체가입 및 협약',cnt(club,'d30'),'y'],
+      ['contract|Y','30일 안에 종료하거나 통보할 계약',C.ctr.filter(function(x){return x.key<=30}).length,'y'],
+      ['contract|N','끝났는데 종료로 표시하지 않은 계약',over,'g'],['contract|?','진행 여부를 확인할 계약',chk,'g']].filter(function(x){return x[2]});
+    h+='<div class="g2"><section class="pn"><h3>처리할 일</h3>'+(todo.length?'<div class="todo">'+todo.map(function(x){ return '<button type="button" data-gt="'+x[0]+'"><i class="'+x[3]+'"></i><span>'+x[1]+'</span><b>'+x[2]+'건</b><em>›</em></button>'; }).join('')+'</div>':'<div class="empty2">처리할 일이 없습니다.</div>')+'</section>'+
+      '<section class="pn"><h3>상태</h3>'+[['cert','대외인증',cert],['club','단체가입 및 협약',club]].map(function(g){ const p=certParts(g[2]); return '<div class="stb"><div class="cap"><a href="#ga/'+g[0]+'">'+g[1]+'</a><span>'+g[2].length+'건</span></div>'+segBar(p)+'<div class="lg">'+p.filter(function(x){return x[2]}).map(function(x){return '<span><i class="'+x[0]+'"></i>'+x[1]+' <b>'+x[2]+'</b></span>'}).join('')+'</div></div>'; }).join('')+
+      (function(){ const p=[['ok','진행 중',C.ctr.length],['d90','확인 필요',chk],['none','종료',D.contract.filter(function(c){return c['진행']==='N'}).length]]; return '<div class="stb"><div class="cap"><a href="#ga/contract">계약</a><span>'+D.contract.length+'건</span></div>'+segBar(p)+'<div class="lg">'+p.map(function(x){return '<span><i class="'+x[0]+'"></i>'+x[1]+' <b>'+x[2]+'</b></span>'}).join('')+'</div></div>'; })()+'</section></div>';
+    h+='<section class="pn"><h3>90일 안에 돌아오는 일정 <span>'+soon.length+'건</span></h3>'+(soon.length?'<div class="sch">'+soon.map(function(x){ return '<div class="row" tabindex="0" role="button" data-gaedit="'+esc(x.id)+'"><span class="dday '+dCls(x.d)+'">'+dText(x.d)+'</span><span class="dt">'+esc(x.date)+'</span><span class="tg">'+esc(x.tag)+'</span><span class="nm">'+esc(x.name)+(x.org&&x.name.indexOf(x.org)<0?'<small>'+esc(x.org)+'</small>':'')+'</span><span class="wh" title="'+esc(x.what)+'">'+esc(x.what)+'</span></div>'; }).join('')+'</div>':'<div class="empty2">90일 안에 돌아오는 일정이 없습니다.</div>')+'</section>';
+    /* 앞으로 12개월 */
+    const p=GAD.today.split('-').map(Number), M=[]; for(let i=0;i<12;i++){ const d=new Date(Date.UTC(p[0],p[1]-1+i,1)); M.push({k:d.toISOString().slice(0,7),y:d.getUTCFullYear(),m:d.getUTCMonth()+1,a:0,b:0}); }
+    S.forEach(function(x){ if(x.d<0||x.tab==='grant') return; const m=M.find(function(o){return o.k===x.date.slice(0,7)}); if(m) m[x.tab==='contract'?'b':'a']++; });
+    const mx=Math.max.apply(null,M.map(function(m){return m.a+m.b}).concat(1));
+    const by={}; C.fx.forEach(function(f){ if(HAS(f['금액'])){ const k=f['계정과목']||'기타'; by[k]=(by[k]||0)+monthly(f); } }); const ks=Object.keys(by).sort(function(a,b){return by[b]-by[a]}).slice(0,5);
+    h+='<div class="g2"><section class="pn"><h3>앞으로 12개월 만료·납부 건수</h3><div class="mch">'+M.map(function(m,i){ return '<div title="'+m.y+'년 '+m.m+'월: 인증·단체 '+m.a+'건, 계약 '+m.b+'건"><em>'+(m.a+m.b||'')+'</em><span class="cb"><i class="mb" style="height:'+(m.b/mx*100)+'%"></i><i class="ma" style="height:'+(m.a/mx*100)+'%"></i></span><small>'+(i===0||m.m===1?"<b>'"+String(m.y).slice(2)+'</b> ':'')+m.m+'월</small></div>'; }).join('')+'</div><div class="lg"><span><i class="ok"></i>인증·단체·협약</span><span><i class="ct"></i>계약</span></div></section>'+
+      '<section class="pn"><h3>월 고정비 <span>'+won(C.fxSum)+'원</span></h3><div class="fxb">'+ks.map(function(k){ return '<div><span>'+esc(k)+'</span><span class="tr"><i style="width:'+Math.max(2,by[k]/by[ks[0]]*100)+'%"></i></span><b>'+won(by[k])+'원</b></div>'; }).join('')+'</div></section></div>';
+    return h;
+  }
+
+  function gaCerts(tab){
+    const g=CERT_G[tab], all=certAll().filter(function(c){return c['구분']===g}), p=certParts(all);
+    let h='<div class="sechd"><h3>'+g+'</h3><span class="cnt">'+all.length+'건</span>'+(canEdit()?'<button class="add" data-gaadd="cert|'+g+'">+ 추가</button>':'')+'</div>';
+    if(!all.length) return h+'<div class="empty2">등록된 항목이 없습니다.</div>';
+    return h+segBar(p)+'<div class="ctbar"><button class="ctseg'+(CEF.st===''?' on':'')+'" data-cef="">전체 <span class="na">'+all.length+'</span></button>'+
+      p.filter(function(x){return x[2]}).map(function(x){ return '<button class="ctseg'+(CEF.st===x[0]?' on':'')+'" data-cef="'+x[0]+'">'+x[1]+' <span class="na">'+x[2]+'</span></button>'; }).join('')+
+      '<input type="search" data-ceq placeholder="이름·기관·메모 검색" value="'+esc(CEF.q)+'"></div><div id="celist">'+ceList(tab)+'</div>'+
+      (tab==='club'?'<div class="closed">납부 확인일: 회원 기간을 확인하지 못해 지난번 납부 시기를 기준으로 잡은 점검일입니다. 실제 만료일이 아닙니다.</div>':'');
+  }
+  function ceList(tab){
+    const q=CEF.q.trim().toLowerCase(), t=GAD.today;
+    const L=certAll().filter(function(c){ return c['구분']===CERT_G[tab]&&(!CEF.st||certSt(c)===CEF.st)&&(!q||[c['이름'],c['기관'],c['번호'],c['비고'],c['담당자']].join(' ').toLowerCase().indexOf(q)>=0); })
+      .sort(function(a,b){ return (a['종료일']||'9999')<(b['종료일']||'9999')?-1:1; });
+    if(!L.length) return '<div class="empty2">조건에 맞는 항목이 없습니다.</div>';
+    return '<div class="cel"><div class="ceh"><span>상태</span><span>이름</span><span>유효기간</span><span>금액</span><span>담당</span><span>메모</span><span>원본</span></div>'+L.map(function(c){
+      const s=certSt(c), d=days(t,c['종료일']), tot=days(c['시작일'],c['종료일']), u=safeUrl(c['원본폴더']), pay=c['날짜기준']==='납부 확인일';
+      const pc=tot>0?Math.min(100,Math.max(0,(tot-d)/tot*100)):null;
+      return '<div class="cer" tabindex="0" role="button" data-gaedit="cert|'+esc(c['ID'])+'"><span class="c1">'+stChip(s)+'<small>'+(s==='none'?'':dText(d))+'</small></span>'+
+        '<span class="c2"><b>'+esc(c['이름'])+'</b><small>'+esc([c['세부구분'],c['기관'],c['번호']].filter(Boolean).join(' · '))+'</small></span>'+
+        '<span class="c3">'+(c['종료일']?(c['시작일']?esc(c['시작일'])+' ~ ':(pay?'':'~ '))+esc(c['종료일']):esc(c['시작일']?c['시작일']+' ~':'–'))+(pay?'<small>납부 확인일</small>':pc===null?'':'<i class="pg '+s+'"><i style="width:'+pc+'%"></i></i>')+'</span>'+
+        '<span class="c4">'+(HAS(c['금액'])?won(c['금액'])+'원':'<span class="na">–</span>')+'</span><span class="c5">'+ownerCell('cert',c)+'</span>'+
+        '<span class="c6">'+(c['처리']?'<em>'+esc(c['처리'])+'</em> ':'')+esc(c['비고']||'')+'</span>'+
+        '<span class="c7">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">열기</a>':'<span class="na">–</span>')+'</span></div>'; }).join('')+'</div>';
+  }
+  function ceRefresh(){ const el=$('celist'); if(el) el.innerHTML=ceList(gaTab()); document.querySelectorAll('[data-cef]').forEach(function(b){ b.classList.toggle('on',b.getAttribute('data-cef')===CEF.st); }); }
+  document.addEventListener('click',function(e){ if(MODE!=='ga'||!e.target.closest) return;
+    const f=e.target.closest('[data-cef]'); if(f){ CEF.st=f.getAttribute('data-cef'); ceRefresh(); return; }
+    const g=e.target.closest('[data-gt]'); if(g){ const p=g.getAttribute('data-gt').split('|'); if(p[0]==='contract'){ CF.st=p[1]; CF.type=''; CF.q=''; } else { CEF.st=p[1]; CEF.q=''; } GAKEEP=true; location.hash='#ga/'+p[0]; } });
+  document.addEventListener('input',function(e){ if(MODE==='ga'&&e.target.matches&&e.target.matches('[data-ceq]')){ CEF.q=e.target.value; const el=$('celist'); if(el) el.innerHTML=ceList(gaTab()); } });
+  document.addEventListener('keydown',function(e){ if(MODE==='ga'&&(e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[role=button][data-gaedit]')){ e.preventDefault(); e.target.click(); } });
+  let GAKEEP=false;
 
   function addBtn(kind, label){ return canEdit()?'<button class="add" data-gaadd="'+kind+'">+ '+label+'</button>':''; }
 
@@ -1788,8 +1913,8 @@ var PPTX = (function(){
     if(MODE!=='ga') return;
     const go=e.target.closest('[data-go]'); if(go){ e.preventDefault(); $(go.getAttribute('data-go')).scrollIntoView({behavior:'smooth'}); return; }
     const f=e.target.closest('[data-gaf]'); if(f){ GAF=f.getAttribute('data-gaf'); $('ga3').innerHTML=gaGrants(gaCalc()); return; }
-    const a=e.target.closest('[data-gaadd]'); if(a){ gaForm(a.getAttribute('data-gaadd'), null); return; }
-    const ed=e.target.closest('[data-gaedit]'); if(ed){ const p=ed.getAttribute('data-gaedit').split('|'); const it=GAD.data[p[0]].find(function(x){return x['ID']===p[1]}); if(it) gaForm(p[0], it); }
+    const a=e.target.closest('[data-gaadd]'); if(a){ const p=a.getAttribute('data-gaadd').split('|'); gaForm(p[0], null, p[1]?{'구분':p[1],'날짜기준':'만료일'}:null); return; }
+    const ed=e.target.closest('[data-gaedit]'); if(ed && !e.target.closest('a,select')){ const p=ed.getAttribute('data-gaedit').split('|'); const it=GAD.data[p[0]].find(function(x){return x['ID']===p[1]}); if(it) gaForm(p[0], it); }
   });
 
   function gaForm(kind, it, preset){
@@ -1805,7 +1930,7 @@ var PPTX = (function(){
       else if(c.t==='date') inp='<input type="date" name="'+esc(c.k)+'" value="'+esc(v)+'"'+(ro?' disabled':'')+'>';
       else if(c.t==='num') inp='<input inputmode="numeric" name="'+esc(c.k)+'" value="'+(v===''||v==null?'':esc(won(v)))+'"'+(ro?' disabled':'')+' data-num="1">';
       else inp='<input name="'+esc(c.k)+'" value="'+esc(v)+'"'+(ro?' disabled':'')+(c.t==='url'?' placeholder="https://…"':c.t==='dtext'?' placeholder="YYYY-MM-DD"':'')+'>';
-      const full=['비고','계약서링크','자료링크','사업명','계약명','항목','지원내용','진행현황'].indexOf(c.k)>=0;
+      const full=['비고','계약서링크','자료링크','사업명','계약명','항목','지원내용','진행현황','이름','원본폴더'].indexOf(c.k)>=0;
       h+='<label class="'+(full?'full':'')+'"><span class="'+(c.req?'req':'')+'">'+esc(lab)+'</span>'+inp+'</label>';
     });
     h+='</form>';
@@ -1816,7 +1941,7 @@ var PPTX = (function(){
     m.onclick=function(e){
       if(e.target===m || e.target.closest('.cancel')){ close(); return; }
       if(e.target.closest('.del')){
-        if(!window.confirm('「'+(it['사업명']||it['계약명']||it['항목'])+'」 항목을 삭제할까요? 시트에서도 삭제됩니다.')) return;
+        if(!window.confirm('「'+(it['사업명']||it['계약명']||it['항목']||it['이름'])+'」 항목을 삭제할까요? 시트에서도 삭제됩니다.')) return;
         call('deleteGa',{token:TOKEN, kind:kind, id:it['ID']}).then(function(r){ if(!r.ok){ toast(r.msg||'삭제 실패', true); return; } close(); toast('삭제했습니다.'); showGa(); }).catch(function(){ toast('서버 연결 오류', true); });
         return;
       }
@@ -1852,7 +1977,7 @@ var PPTX = (function(){
   });
 
   /* 담당자 개별 변경 — 표의 담당자 칸에서 바로 바꿈 */
-  function ownerNames(){ const set={}; ['fixed','contract','grant'].forEach(function(k){ (GAD.data[k]||[]).forEach(function(x){ const o=String(x['담당자']||'').trim(); if(o) set[o]=1; }); }); return Object.keys(set).sort(); }
+  function ownerNames(){ const set={}; ['fixed','contract','grant','cert'].forEach(function(k){ (GAD.data[k]||[]).forEach(function(x){ const o=String(x['담당자']||'').trim(); if(o) set[o]=1; }); }); return Object.keys(set).sort(); }
   function ownerCell(kind, it){
     if(!canEdit()) return cell(it['담당자']);
     const cur=String(it['담당자']||'');
@@ -1870,7 +1995,7 @@ var PPTX = (function(){
     call('saveGa',{token:TOKEN, kind:p[0], id:p[1], fields:fields}).then(function(r){
       sel.disabled=false;
       if(!r.ok){ it['담당자']=prev; sel.value=prev||''; toast(r.msg||'변경 실패', true); return; }
-      toast('「'+(it['항목']||it['계약명']||it['사업명'])+'」 담당자 → '+(v||'미지정'));
+      toast('「'+(it['항목']||it['계약명']||it['사업명']||it['이름'])+'」 담당자 → '+(v||'미지정'));
       if(![].some.call(sel.options,function(o){return o.value===v})) renderGa();
     }).catch(function(){ sel.disabled=false; it['담당자']=prev; sel.value=prev||''; toast('서버 연결 오류', true); });
   });
